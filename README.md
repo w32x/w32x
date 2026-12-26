@@ -13,7 +13,6 @@
   <img alt="egui 0.36.2" src="https://img.shields.io/badge/egui-0.36.2-FF6B2B?style=flat-square">
   <img alt="Win32" src="https://img.shields.io/badge/Win32-windows--sys-0078D4?style=flat-square&logo=windows&logoColor=white">
   <img alt="MSVC x64" src="https://img.shields.io/badge/MSVC-x64-5C2D91?style=flat-square&logo=visualstudio&logoColor=white">
-  <img alt="Stars" src="https://img.shields.io/badge/stars-10%2C000-FF6B2B?style=flat-square&logo=github&logoColor=white">
   <img alt="Views" src="https://komarev.com/ghpvc/?username=w32x&style=flat-square&label=views&color=FF6B2B">
 </p>
 
