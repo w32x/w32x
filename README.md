@@ -53,4 +53,6 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=w32x&hide_border=true&background=00000000&stroke=FF6B2B&ring=FF6B2B&fire=FF6B2B&currStreakLabel=FF6B2B&sideLabels=E6E6E6&dates=9A9A9A&currStreakNum=E6E6E6&sideNums=E6E6E6" alt="Streak do w32x">
 </p>
-<p align="center">Feito por <a href="https://github.com/w32x">@w32x</a></p>
+<p align="center">Feito por <a href="https://github.com/w32x">@w32x</a> · <a href="https://w32x.github.io/">w32x.github.io</a></p>
+
+<p align="center">Se algum app te ajudou, deixa uma estrela: <a href="https://github.com/w32x/ThermalStrike/stargazers">ThermalStrike</a> · <a href="https://github.com/w32x/ByteClean/stargazers">ByteClean</a> · <a href="https://github.com/w32x/OptiScaler/stargazers">OptiScaler</a> · <a href="https://github.com/w32x/WinBoot/stargazers">WinBoot</a>.</p>
