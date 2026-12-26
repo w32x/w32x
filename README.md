@@ -20,7 +20,7 @@
   <tr>
     <td align="center" width="33%">
       <a href="https://github.com/w32x/ThermalStrike">
-        <img src="assets/thermalstrike.png" width="96" alt="ThermalStrike">
+        <img src="assets/thermalstrike-256.png" width="96" alt="ThermalStrike">
       </a>
       <h3><a href="https://github.com/w32x/ThermalStrike">ThermalStrike</a></h3>
       <p>Limites de energia e temperatura para APUs Ryzen mobile (Rembrandt). Lê temperatura, potência e clock direto do SMU pelo PawnIO e reenvia o perfil STAPM/FAST/SLOW a cada 3 segundos, porque o firmware volta aos padrões quando o PC fica ocioso. Perfis Extreme (55/70/65 W, teto de 95 °C) e Máximo (70/85/70 W, teto de 100 °C).</p>
@@ -29,7 +29,7 @@
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/w32x/ByteClean">
-        <img src="assets/byteclean.png" width="96" alt="ByteClean">
+        <img src="assets/byteclean-256.png" width="96" alt="ByteClean">
       </a>
       <h3><a href="https://github.com/w32x/ByteClean">ByteClean</a></h3>
       <p>Faxina e ajustes do Windows 11 com UAC no arranque. Temporários, duplicados por SHA-256, arquivos grandes, pastas vazias e triturador em 3 passes. Tem Modo Jogo com reversão, motor YARA próprio, catálogo de telemetria, tweaks do sistema e desinstalação de bloatware da Store, cada um com backup em <code>%LOCALAPPDATA%\VOIDCLEANNER\backups</code>.</p>
@@ -38,7 +38,7 @@
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/w32x/OptiScaler">
-        <img src="assets/optiscaler.png" width="96" alt="OptiScaler">
+        <img src="assets/optiscaler-256.png" width="96" alt="OptiScaler">
       </a>
       <h3><a href="https://github.com/w32x/OptiScaler">OptiScaler</a></h3>
       <p>Instala, atualiza e remove o OptiScaler e os componentes dele (Fakenvapi, DLSSG to FSR3, FSR 4, OptiPatcher, DLSS Enabler) nos jogos instalados. Acha as pastas em Steam, Epic, GOG, EA, Ubisoft, Battle.net, Heroic, Xbox e Lutris, baixa os releases oficiais do GitHub e guarda backup das DLLs originais antes de trocar qualquer arquivo.</p>
