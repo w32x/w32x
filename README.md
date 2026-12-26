@@ -5,9 +5,6 @@
 <h1 align="center">w32x</h1>
 
 <p align="center">
-</p>
-
-<p align="center">
   <img alt="Brasil" src="https://img.shields.io/badge/Brasil-pt--BR-009C3B?style=flat-square">
   <img alt="Rust" src="https://img.shields.io/badge/Rust-MSVC-DEA584?style=flat-square&logo=rust&logoColor=white">
   <img alt="Windows 11 x64" src="https://img.shields.io/badge/Windows%2011-x64-0078D4?style=flat-square&logo=windows11&logoColor=white">
