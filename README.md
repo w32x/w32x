@@ -5,7 +5,6 @@
 <h1 align="center">w32x</h1>
 
 <p align="center">
-  Ferramentas nativas para Windows 11 em Rust e egui. Sem Electron e sem runtime web: cada app é um <code>.exe</code> que fala direto com o Win32.
 </p>
 
 <p align="center">
@@ -55,11 +54,4 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=w32x&hide_border=true&background=00000000&stroke=FF6B2B&ring=FF6B2B&fire=FF6B2B&currStreakLabel=FF6B2B&sideLabels=E6E6E6&dates=9A9A9A&currStreakNum=E6E6E6&sideNums=E6E6E6" alt="Streak do w32x">
 </p>
-
-## Stack
-
-- Rust stable com toolchain MSVC x64, `build.rs` com ícone e manifesto embutidos em cada executável.
-- `egui`/`eframe` 0.36.2 e `windows-sys`/`windows` para chamadas Win32, DWM e DPI.
-- Nada de serviço hospedado nem telemetria: cada ferramenta roda localmente e só acessa a rede para baixar componentes e atualizações (releases no GitHub, PawnIO, winget).
-
 <p align="center">Feito por <a href="https://github.com/w32x">@w32x</a></p>
